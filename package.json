@@ -1,6 +1,6 @@
 {
   "name": "@openkaiden/mcp-registry-types",
-  "version": "1.2.0",
+  "version": "1.4.0-next",
   "description": "TypeScript types for the Model Context Protocol (MCP) Registry API",
   "repository": "https://github.com/openkaiden/mcp-registry-types",
   "publishConfig": {
